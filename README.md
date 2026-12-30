@@ -1,6 +1,25 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/JCT9HXj3)
+'Solutions for Virtual Laboratory Tools for Hydrogen Training' project
 
-Project Brief: Hydrogen is a critical energy carrier as the world prepares to transition to sustainable green energy systems.
+**Portfolio Mirror Notice:** This repository is a personal snapshot of a collaborative final-year Bachelor of Information Technology capstone project developed at Federation University for an internal academic stakeholder.
+	It is preserved here with full commit history for career and recruitment purposes.
+
+---
+
+# Hydrogen Lab Safety – Next.js
+
+A **Next.js 14 App Router** application with TypeScript for hydrogen technology training.
+	Features an interactive lab safety scenario, informative modules, a randomised quiz, administrative progress tracking and a dashboard tracking these scenarios, modules and quizzes.
+
+This README covers project background, project structure and getting the app running.
+	Known bugs and inconsistencies are tracked in [`BUG_REPORT.md`](./BUG_REPORT.md);
+	Deeper explanations of how individual features work are in [`ADDITIONAL_INFO.md`](./ADDITIONAL_INFO.md);
+	How to change or update the app's content (hotspots, module content, lab image) is in [`EDITING_GUIDE.md`](./EDITING_GUIDE.md).
+
+---
+
+## Project Brief
+
+Hydrogen is a critical energy carrier as the world prepares to transition to sustainable green energy systems.
 	However, hydrogen is very different from the traditionally used fuels (diesel, petrol) and power systems where electrons are the energy carriers.
 	This necessitates tools to educate and increased general awareness to ensure public safety both for users and non-users.
 
@@ -16,22 +35,38 @@ The tools, preferably interactive, would mimic simulated laboratory and/or indus
 
 The purpose of the tool is to take a non-expert/beginner to an intermediate stage to ensure readiness to work/navigate safely in a real hydrogen-related workspace by increasing hydrogen awareness.
 
-Client:
-A/Prof Surbhi Sharma (surbhi.sharma@federation.edu.au)
+---
 
-Project Supervisors:
-A/Prof Surbhi Sharma (surbhi.sharma@federation.edu.au)
-Prof Bhavna Antony
+## Live Deployment & Demo Access
 
-# Hydrogen Lab Safety – Next.js
+**Live Site:** https://hydrogen-training.vercel.app/
 
-A **Next.js 14 App Router** application with TypeScript for hydrogen technology training.
-	Features an interactive lab safety scenario, informative modules, a randomised quiz, administrative progress tracking and a dashboard tracking these scenarios, modules and quizzes.
+**Guest Credentials:**
+	Username: user@address.com
+	Password: password
 
-This README covers project structure and getting the app running.
-	Known bugs and inconsistencies are tracked in [`BUG_REPORT.md`](./BUG_REPORT.md);
-	Deeper explanations of how individual features work are in [`ADDITIONAL_INFO.md`](./ADDITIONAL_INFO.md);
-	How to change or update the app's content (hotspots, module content, lab image) is in [`EDITING_GUIDE.md`](./EDITING_GUIDE.md).
+---
+
+## Tech Stack
+
+**- Frontend:** Next.js, React, Typescript
+**- Backend / Database:** Supabase
+**- Authentication:** Firebase
+**- Hosting & Deployment:** Vercel
+
+---
+
+## My Contributions
+
+- Established the Next.js application structure.
+- Built the Supabase database schema and integrated live CRUD operations across multiple pages.
+- Developed multiple pages, either from scratch or based on HTML/CSS/JavaScript files.
+- Established unit & integration testing methods.
+- Regularly maintained README and other documentation.
+- Performed major graphics update - Revised colour scheme, font sizing, CSS file structure, etc.
+
+> **Note:** This application was built collaboratively as part of a capstone development team.
+	While the commit history reflects contributions from all group members, this section outlines the specific architecture, features, and integrations I personally owned.
 
 ---
 
