@@ -42,8 +42,9 @@ The purpose of the tool is to take a non-expert/beginner to an intermediate stag
 **Live Site:** https://hydrogen-training.vercel.app/
 
 **Guest Credentials:**
-	Username: user@address.com
-	Password: password
+
+Username: user@address.com
+Password: password
 
 ---
 
