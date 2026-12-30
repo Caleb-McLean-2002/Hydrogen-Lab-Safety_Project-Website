@@ -1,4 +1,4 @@
-'Solutions for Virtual Laboratory Tools for Hydrogen Training' project
+# Solutions for Virtual Laboratory Tools for Hydrogen Training project
 
 **Portfolio Mirror Notice:** This repository is a personal snapshot of a collaborative final-year Bachelor of Information Technology capstone project developed at Federation University for an internal academic stakeholder.
 	It is preserved here with full commit history for career and recruitment purposes.
