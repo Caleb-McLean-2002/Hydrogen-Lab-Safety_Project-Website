@@ -44,6 +44,7 @@ The purpose of the tool is to take a non-expert/beginner to an intermediate stag
 **Guest Credentials:**
 
 Username: user@address.com
+
 Password: password
 
 ---
